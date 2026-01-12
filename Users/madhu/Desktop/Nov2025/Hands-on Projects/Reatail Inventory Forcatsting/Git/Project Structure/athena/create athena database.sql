@@ -1,0 +1,1 @@
+CREATE DATABASE IF NOT EXISTS s3m_retail_db;
