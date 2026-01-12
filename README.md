@@ -87,9 +87,8 @@ ORDER BY date;
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
-```
 ├── lambda_function.py
 ├── sample-data/
 │   └── grocery_chain_data.csv
@@ -98,11 +97,9 @@ ORDER BY date;
 ├── architecture/
 │   └── architecture-diagram.png
 ├── README.md
-```
 
----
 
-## 🚀 How to Run This Project
+## How to Run This Project
 
 1. Create an S3 bucket and upload the CSV file
 2. Create DynamoDB tables as defined above
@@ -112,9 +109,7 @@ ORDER BY date;
 6. Create Athena external tables
 7. Run analytics queries in Athena
 
----
-
-## 🔐 IAM Permissions Required
+## IAM Permissions Required
 
 * `s3:GetObject`
 * `s3:PutObject`
@@ -123,9 +118,8 @@ ORDER BY date;
 * `dynamodb:DescribeTable`
 * `athena:*` (for querying)
 
----
 
-## 🎯 Key Learnings
+## Key Learnings
 
 * Event-driven serverless architectures
 * Real-time data ingestion using AWS
@@ -133,14 +127,10 @@ ORDER BY date;
 * Athena query troubleshooting
 * IAM permission debugging
 
----
-
 Demo Video : https://drive.google.com/file/d/1rustCJ7lz0zd5PV1dwYpH0zIKYJcrzgc/view?usp=sharing
 
 
----
-
-## 👤 Author
+## Author
 
 **Madhu Gundarapu**
 Cloud & AWS Enthusiast
